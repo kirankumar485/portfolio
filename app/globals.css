@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;background:#080808}
+body{background:#080808;color:#fff;overflow-x:hidden}
+@media (pointer:fine){body{cursor:none}a,button,input,textarea{cursor:none}}
+:focus-visible{outline:2px solid #c6ff1a;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
